@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi, I'm Dawood 👋
 
-<!--
-**dawood-jibran/dawood-jibran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BS Software Engineering student at FAST National University (Faisalabad Campus)  
+💻 Learning software development by building real projects  
+☕ Powered by code, caffeine, and first-semester ragra
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+I'm a beginner software engineering student with hands-on experience in both
+**web development** and **console-based programming**.  
+I enjoy turning ideas into working projects and learning through practice.
+
+---
+
+## 🛠️ Tech Stack
+- **Languages:** C++, JavaScript  
+- **Web:** HTML, CSS  
+- **Concepts:** Programming fundamentals, file handling, problem solving
+
+---
+
+## 📌 Featured Projects
+
+### 🚗 Dodge Unofficial Website
+A front-end website built as my **IICT final project**, inspired by Dodge.
+
+- Tech: HTML, CSS, JavaScript  
+- 🔗 Repo: https://github.com/dawood-jibran/Dodge-Unofficial-Website
+
+---
+
+### 🎮 Console-Based Quiz Game
+A terminal-based quiz game built in **C++** using file handling and arrays.
+
+- Tech: C++  
+- 🔗 Repo: https://github.com/dawood-jibran/Console-Based-Game
+
+---
+
+## 📈 Currently Learning
+- Advanced C++ concepts  
+- JavaScript & DOM manipulation  
+- Writing cleaner and more organized code
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: *(add your LinkedIn profile link here)*
+
+⭐ Still a student, still learning — building one project at a time.
