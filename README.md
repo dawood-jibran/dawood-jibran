@@ -1,4 +1,4 @@
-# Hi, I'm Dawood 👋
+# Hi, I'm Dawood Jibran 👋
 
 🎓 BS Software Engineering student at FAST National University (Faisalabad Campus)  
 💻 Learning software development by building real projects  
@@ -46,6 +46,6 @@ A terminal-based quiz game built in **C++** using file handling and arrays.
 ---
 
 ## 📫 Connect With Me
-- LinkedIn: *(add your LinkedIn profile link here)*
+- LinkedIn: https://www.linkedin.com/in/dawood-jibran-5692033a0/
 
 ⭐ Still a student, still learning — building one project at a time.
