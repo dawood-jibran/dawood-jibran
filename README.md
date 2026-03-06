@@ -2,7 +2,7 @@
 
 🎓 BS Software Engineering student at FAST NUCES (Faisalabad Campus)  
 💻 Learning software development by building projects, one line of code at a time  
-☕ Powered by caffeine, first-semester ragra, and curiosity 😅
+☕ Powered by caffeine, second-semester ragra, and curiosity 😅
 
 ---
 
