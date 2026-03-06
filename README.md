@@ -38,6 +38,6 @@ A **terminal-based quiz game in C++** using file handling and arrays.
 ---
 
 ## 🌐 Connect With Me
-- LinkedIn: *(https://www.linkedin.com/in/dawood-jibran-5692033a0)*
+- LinkedIn: *(https://www.linkedin.com/in/dawood-jibran)*
 
 ⭐ Still a student, still learning — building projects, breaking things, fixing bugs, and having fun along the way.
