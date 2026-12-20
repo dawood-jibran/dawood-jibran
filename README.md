@@ -1,7 +1,7 @@
 # Hi, I'm Muhammad Dawood 👋
 
 🎓 BS Software Engineering student at **FAST-NUCES** (Chiniot-Faisalabad Campus)  
-💻 Learning by building — from full-stack web apps to data structures and 16-bit x86 assembly  
+💻 Learning by building — from full-stack web apps and 3D showcases to C++ engines and 16-bit x86 assembly  
 ☕ Powered by caffeine, third-semester ragra, and curiosity 😅
 
 ---
@@ -10,9 +10,25 @@
 
 ### 🚐 VanMate — Smart Campus & School Transport Manager
 My **Software Engineering (SE1001)** project — a full-stack transport management platform built with **React 19, Vite, Express, and SQLite**. Supports four role-based portals (Parent, Driver, Van Owner, Admin) with authentication, route tracking, absence cutoffs, fee receipts, analytics, and SOS emergency alerts.  
-🔗 [GitHub Repo](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fdawood-jibran%2Fvanmate-transport-manager) · [Latest Release (v2.0.0)](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fdawood-jibran%2Fvanmate-transport-manager%2Freleases%2Ftag%2Fv2.0.0)
+🔗 [GitHub Repo](https://github.com/dawood-jibran/VanMate-Transport-Manager) · [Latest Release (v2.0.0)](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fdawood-jibran%2FVanMate-Transport-Manager%2Freleases%2Ftag%2Fv2.0.0)
 
 *What I learned:* full-stack architecture, REST API design, SQLite schema modeling, role-based access control, Git workflows, QA testing, and semantic releases.
+
+---
+
+### 🚗 Dodge 3D Showroom — Minimalist Editorial Showcase
+A full-scale **Three.js** redesign of my **IICT final project** (team of 3) — featuring a soft warm-stone light/dark theme, glassmorphic floating bottom dock, scroll-reveal animations, custom editorial photography, model comparison tools, and an interactive **3D clearcoat studio** with `.glb` / `.gltf` support.  
+🔗 [Live Demo](https://dawood-jibran.github.io/Dodge-3D-Showroom/) · [GitHub Repo](https://github.com/dawood-jibran/Dodge-3D-Showroom) · [Latest Release (`V2.0.0`)](https://github.com/dawood-jibran/Dodge-3D-Showroom/releases/tag/V2.0.0)
+
+*What I learned:* WebGL/Three.js studio lighting, responsive editorial UI/UX, modular front-end architecture, and GitHub Pages deployment.
+
+---
+
+### ♟️ Console Chess Engine (C++)
+My **OOP Lab** semester-end project (team of 3) — an object-oriented console chess engine in **C++** with explicit per-piece movement and traversal validation, check handling, `Makefile`, and automated **GitHub Actions** CI builds.  
+🔗 [GitHub Repo](https://github.com/dawood-jibran/Console-Chess-Engine) · [Latest Release (V1.0.0)](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fdawood-jibran%2FConsole-Chess-Engine%2Freleases%2Ftag%2FV1.0.0)
+
+*What I learned:* OOP design, validation logic, Makefiles, CI workflows with GitHub Actions, and collaborative C++ development.
 
 ---
 
@@ -31,23 +47,17 @@ My **COAL (EL-2003)** semester project (team of 2) — a real-mode MS-DOS platfo
 
 ---
 
-### 🚗 Dodge Unofficial Website
-My **IICT final project** — a Dodge-themed website built with **HTML, CSS, and JavaScript**.  
-🔗 [GitHub Repo](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fdawood-jibran%2FDodge-Unofficial-Website)
-
-*What I learned:* front-end fundamentals, DOM manipulation, debugging, and static hosting with GitHub Pages.
-
----
-
 ### 🎮 Console-Based Quiz Game
 A **terminal-based quiz game in C++** using file handling and arrays.  
-🔗 [GitHub Repo](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fdawood-jibran%2FConsole-Based-Game)
+🔗 [GitHub Repo](https://github.com/dawood-jibran/Console-Based-Game)
 
 *What I learned:* console I/O, file reading/writing, loops, arrays, and interactive CLI flow.
 
 ---
 
 ## 🛠️ Tech Stack
+
+
 
 
 
