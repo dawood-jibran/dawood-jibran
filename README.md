@@ -2,7 +2,6 @@
 
 - 🎓 BS Software Engineering student at **FAST-NUCES** (Chiniot-Faisalabad Campus)
 - 💻 Learning by building — from full-stack web apps and 3D showcases to C++ engines and 16-bit x86 assembly
-- ☕ Powered by caffeine, third-semester ragra, and curiosity 😅
 
 ## 🚀 Featured Projects
 
