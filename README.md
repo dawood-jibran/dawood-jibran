@@ -50,17 +50,17 @@
 
 ## 🛠 Tech Stack
 
-&lt;p&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&amp;logoColor=white&quot; alt=&quot;C++17&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/NASM-16--bit%20x86-blueviolet?logo=assemblyscript&amp;logoColor=white&quot; alt=&quot;NASM 16-bit x86&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&amp;logoColor=black&quot; alt=&quot;JavaScript&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/React-19-61DAFB?logo=react&amp;logoColor=black&quot; alt=&quot;React 19&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Three.js-WebGL-000000?logo=threedotjs&amp;logoColor=white&quot; alt=&quot;Three.js&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Node.js-Express-339933?logo=nodedotjs&amp;logoColor=white&quot; alt=&quot;Node.js &amp; Express&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/SQLite-003B57?logo=sqlite&amp;logoColor=white&quot; alt=&quot;SQLite&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Git-F05032?logo=git&amp;logoColor=white&quot; alt=&quot;Git&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/GitHub%20Actions-CI-2088FF?logo=githubactions&amp;logoColor=white&quot; alt=&quot;GitHub Actions&quot; /&gt;
-&lt;/p&gt;
+<p>
+  <img src="https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white" alt="C++17" />
+  <img src="https://img.shields.io/badge/NASM-16--bit%20x86-blueviolet?logo=assemblyscript&logoColor=white" alt="NASM 16-bit x86" />
+  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React 19" />
+  <img src="https://img.shields.io/badge/Three.js-WebGL-000000?logo=threedotjs&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/Node.js-Express-339933?logo=nodedotjs&logoColor=white" alt="Node.js & Express" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-CI-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
 
 ## 📈 Currently Exploring
 
@@ -70,13 +70,13 @@
 
 ## 🌐 Connect With Me
 
-&lt;p&gt;
-  &lt;a href=&quot;https://github.com/dawood-jibran&quot;&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/GitHub-dawood--jibran-181717?logo=github&amp;logoColor=white&quot; alt=&quot;GitHub&quot; /&gt;
-  &lt;/a&gt;
-  &lt;a href=&quot;https://www.linkedin.com/in/dawood-jibran&quot;&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/LinkedIn-Muhammad%20Dawood-0A66C2?logo=linkedin&amp;logoColor=white&quot; alt=&quot;LinkedIn&quot; /&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
+<p>
+  <a href="https://github.com/dawood-jibran">
+    <img src="https://img.shields.io/badge/GitHub-dawood--jibran-181717?logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/dawood-jibran">
+    <img src="https://img.shields.io/badge/LinkedIn-Muhammad%20Dawood-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
 > ⭐ Still a student, still learning — building projects, breaking things, fixing bugs, and enjoying the process.
